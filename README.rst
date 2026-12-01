@@ -6,6 +6,10 @@ djangocms-apphook-setup
 
 Utility function to auto setup apphooks on project startup.
 
+Supported Python versions:
+
+* Python: 3.11
+
 Supported Django versions:
 
 * Django: 3.2, 4.1, 4.2

@@ -18,7 +18,7 @@ def clean(c):
     patterns.extend(glob("*.egg*"))
     patterns.append("**/*.pyc")
     for pattern in patterns:
-        c.run("rm -rf {}".format(pattern))
+        c.run(f"rm -rf {pattern}")
 
 
 @task

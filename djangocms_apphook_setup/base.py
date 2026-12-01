@@ -160,13 +160,13 @@ class AutoCMSAppMixin:
         try:
             if cls.auto_setup and cls.auto_setup.get("enabled", False):
                 if not cls.auto_setup.get("home title", False):
-                    warnings.warn('"home title" is not set in {}.auto_setup attribute'.format(cls))
+                    warnings.warn(f'"home title" is not set in {cls}.auto_setup attribute')
                     return
                 if not cls.auto_setup.get("page title", False):
-                    warnings.warn('"page title" is not set in {}.auto_setup attribute'.format(cls))
+                    warnings.warn(f'"page title" is not set in {cls}.auto_setup attribute')
                     return
                 if cls.app_name and not cls.auto_setup.get("namespace", False):
-                    warnings.warn('"page title" is not set in {}.auto_setup attribute'.format(cls))
+                    warnings.warn(f'"page title" is not set in {cls}.auto_setup attribute')
                     return
                 config = None
                 cls._setup_pages(config)
