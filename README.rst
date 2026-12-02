@@ -8,11 +8,11 @@ Utility function to auto setup apphooks on project startup.
 
 Supported Python versions:
 
-* Python: 3.11
+* Python: 3.11, 3.12 (Django 4.2+), 3.13 (Django 5.2 only)
 
 Supported Django versions:
 
-* Django: 3.2, 4.1, 4.2
+* Django: 3.2, 4.1, 4.2, 5.2
 
 Supported django CMS versions:
 
