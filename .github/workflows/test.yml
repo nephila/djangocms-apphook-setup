@@ -8,14 +8,26 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: ["3.11"]
-        django: [42, 41, 32]
+        python-version: ["3.11", "3.12", "3.13"]
+        django: [52, 42, 41, 32]
         cms: [311, 39]
         exclude:
           - django: 41
             cms: 39
           - django: 42
             cms: 39
+          - django: 52
+            cms: 39
+          - python-version: "3.12"
+            django: 41
+          - python-version: "3.12"
+            django: 32
+          - python-version: "3.13"
+            django: 42
+          - python-version: "3.13"
+            django: 41
+          - python-version: "3.13"
+            django: 32
     steps:
     - uses: actions/checkout@v3
     - name: Set up Python ${{ matrix.python-version }}
